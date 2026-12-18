@@ -1,4 +1,4 @@
-// Last updated: 12/19/2026, 3:17:21 AM
+// Last updated: 12/19/2026, 3:18:23 AM
 1class Solution {
 2public:
 3    int peakIndexInMountainArray(vector<int>& arr) {
@@ -13,10 +13,8 @@
 12                low = mid + 1;
 13            }else if (arr[mid] < arr[mid - 1]) {
 14                high = mid - 1;
-15            } else{
-16                continue;
-17            }
-18        }
-19        return -1;
-20    }
-21};
+15            }
+16        }
+17        return -1;
+18    }
+19};
