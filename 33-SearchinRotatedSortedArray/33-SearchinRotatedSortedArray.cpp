@@ -1,4 +1,4 @@
-// Last updated: 12/19/2026, 5:59:40 AM
+// Last updated: 12/19/2026, 6:01:49 AM
 1class Solution {
 2public:
 3    int PeakIndex(vector<int>& nums) {
